@@ -11,8 +11,9 @@ There are several famous Sound Novels around, like the ones by ryukishi07 (Higur
 
 TL;DR: You can think of a "book with music and images" if you want a quick definition of Sound Novel. No fancy graphics or choices in the storyline, just a good read with multimedia to enhance the experience.
 
-**TODO List**
-High Priority:
+### TODO List
+
+**High Priority:**
 - Fix #SND.
 - A better Title Screen with a decent menu.
 - 3D Images for Top Screen.
