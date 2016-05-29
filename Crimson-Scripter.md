@@ -23,18 +23,7 @@ TL;DR: You can think of a "book with music and images" if you want a quick defin
 - Basic choices linked to a Goto instruction.
 - Goto instruction.
 
-
-**Will Crimson Scripter eventually evolve to Visual Novel scripting?**
-Maybe, but it's not a priority.
-
-**Why did you make this? There are other similar projects out there.**
-Well, initially I wanted to make a Sound Novel myself for the 3DS. So I started looking at the possibilites that were at my hand and then I found the Lua Player Plus and thought this would be a good opportunity.
-I also wanted to have the flexibility to add and remove features at my leisure and to learn something new.
-
-**How does it work?**
-Well, you'll be making a script file and you will save it into a file named script.txt in the same folder as the index.lua and Lua Player Plus .3dsx file. The novel will run from that script.txt file and will look for resources in the same directory.
-
-**Documentation**
+## Documentation
 
 Currently available script instructions:
 - #bgm <path> - Plays a looped BGM in the OGG format (Use Stereo 44.1kHz audio)
@@ -55,12 +44,27 @@ Currently available script instructions:
 - $ - Marks the end of the script.
 
 **Usage**
+
 A Button - Proceeds to the next line of the script.txt
+
 START Button - Saves the current progress.
+
 SELECT Button - Loads the saved game (Only works at the Title Screen)
+
 HOME Button - Exit to HBL.
 
-## **FAQ**
+## FAQ
+
+**Will Crimson Scripter eventually evolve to Visual Novel scripting?**
+Maybe, but it's not a priority.
+
+**Why did you make this? There are other similar projects out there.**
+Well, initially I wanted to make a Sound Novel myself for the 3DS. So I started looking at the possibilites that were at my hand and then I found the Lua Player Plus and thought this would be a good opportunity.
+I also wanted to have the flexibility to add and remove features at my leisure and to learn something new.
+
+**How does it work?**
+Well, you'll be making a script file and you will save it into a file named script.txt in the same folder as the index.lua and Lua Player Plus .3dsx file. The novel will run from that script.txt file and will look for resources in the same directory.
+
 **My files are not being loaded! Why?**
 Make sure your filenames do not use spaces. Example: Instead of "A mp3 file.mp3" rename it to "A_mp3_file.mp3"
 ​
