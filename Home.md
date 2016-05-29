@@ -78,6 +78,9 @@ Download bannertool.zip provided in the download section and edit the images pro
 Edit the file titlescreen.lua inside the /sys folder.​
 
 ## **Changelog**
+_02/22/2016 - 0.3.3 alpha_
+- Project uploaded on Github.
+- Further improvements to overall system stability and other minor adjustments have been made to enhance the user experience.
 
 _02/22/2016 - 0.3.3 alpha_
 -    Several minor bugfixes.
