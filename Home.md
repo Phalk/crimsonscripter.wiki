@@ -84,16 +84,16 @@ _02/22/2016 - 0.3.3 alpha_
 
 
 _02/20/2016 - 0.3.2 alpha_
-    Fixed a critical bug while loading saved games (background image would not load). Please update if you had downloaded 0.3a.
+-     Fixed a critical bug while loading saved games (background image would not load). Please update if you had downloaded 0.3a.
 
 _02/20/2016 - 0.3 alpha_
-    New script instruction: #cl
-    New script instruction: #cr
-    New script instruction: #cm
-    New script instruction: #rl
-    New script instruction: #rr
-    New script instruction: #rm
-    New configuration option: Text background image.
+-     New script instruction: #cl
+-     New script instruction: #cr
+-     New script instruction: #cm
+-     New script instruction: #rl
+-     New script instruction: #rr
+-     New script instruction: #rm
+-     New configuration option: Text background image.
 
 
 _02/20/2016 - 0.2 alpha_
@@ -103,11 +103,11 @@ _02/20/2016 - 0.2 alpha_
     - New script instruction: #append
 - Changed BGM sound from WAV to OGG.
 -     Temporarily disabled #SND instruction.
- -    Default font changed to kaiu.ttf
-  -   Organized all the code and separated into different files.
-   -  Default script is now a placeholder file. The previous available demo will be available for download in a separate file.
-   -  Changed sound service to CSND.
-   -  More things that I forgot.
+-    Default font changed to kaiu.ttf
+-   Organized all the code and separated into different files.
+-  Default script is now a placeholder file. The previous available demo will be available for download in a separate file.
+-  Changed sound service to CSND.
+-  More things that I forgot.
 
 
 _02/16/2016 - 0.1 alpha_
