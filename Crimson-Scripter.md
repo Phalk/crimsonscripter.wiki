@@ -37,22 +37,22 @@ Well, you'll be making a script file and you will save it into a file named scri
 **Documentation**
 
 Currently available script instructions:
--#bgm <path> - Plays a looped BGM in the OGG format (Use Stereo 44.1kHz audio)
--#stopbgm - Stops the playback. (Not working as intended)
--#bg <path> - Changes the TOP SCREEN image. 400x240 pixels.
--#snd <path> - Plays a sound effect once (WAV format) - Disabled for now.
--#wait <miliseconds> - Wait for the specified time and then auto proceeds to the next event.
--#page - Forces a page break.
--#center <text> - Align text to the center.
--#right <text> - Align text to the right.
--#append <file> [position] - Appent an image to the bottom screen aligned with the text block. Position is optional -and can be set to "right" or "center" (if no position is definided, it will align to the left)
--#cl <path> - Insert a character sprite (PNG) aligned to the left of the TOP SCREEN.
--#cm <path> - Insert a a character sprite (PNG) aligned to the middle of the TOP SCREEN.
--#cr <path> - Insert a character sprite (PNG) aligned to the right of the TOP SCREEN.
--#rl - Removes the left character sprite.
--#rm - Removes the middle character sprite.
--#rr - Removes the right character sprite.
--$ - Marks the end of the script.
+- #bgm <path> - Plays a looped BGM in the OGG format (Use Stereo 44.1kHz audio)
+- #stopbgm - Stops the playback. (Not working as intended)
+- #bg <path> - Changes the TOP SCREEN image. 400x240 pixels.
+- #snd <path> - Plays a sound effect once (WAV format) - Disabled for now.
+- #wait <miliseconds> - Wait for the specified time and then auto proceeds to the next event.
+- #page - Forces a page break.
+- #center <text> - Align text to the center.
+- #right <text> - Align text to the right.
+- #append <file> [position] - Appent an image to the bottom screen aligned with the text block. Position is optional - and can be set to "right" or "center" (if no position is definided, it will align to the left)
+- #cl <path> - Insert a character sprite (PNG) aligned to the left of the TOP SCREEN.
+- #cm <path> - Insert a a character sprite (PNG) aligned to the middle of the TOP SCREEN.
+- #cr <path> - Insert a character sprite (PNG) aligned to the right of the TOP SCREEN.
+- #rl - Removes the left character sprite.
+- #rm - Removes the middle character sprite.
+- #rr - Removes the right character sprite.
+- $ - Marks the end of the script.
 
 **Usage**
 A Button - Proceeds to the next line of the script.txt
