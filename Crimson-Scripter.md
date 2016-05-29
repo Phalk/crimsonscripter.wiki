@@ -1,8 +1,10 @@
 ## **Introduction**
+
 Crimson Scripter is a homebrew I made using Lua Player Plus by Rinnegatamante.
 It is a Sound Novel script interpreter for the Nintendo 3DS.
 
-**## What is a Sound Novel?**
+## What is a Sound Novel?
+
 A Sound Novel is a type of visual novel. The term is a trademark by Chunsoft and emphasizes the sound aspects as opposed to visual aspects. Sound novels are actually older than visual novels but because of the trademark the term "visual novel" is the one that's stuck in the long term. For older games the distinction between the two is somewhat notable, but for most modern games there's basically no difference between the meaning of the two terms. Source
 
 There are several famous Sound Novels around, like the ones by ryukishi07 (Higurashi no Naku Koro Ni and Umineko No Naku Koro Ni)
