@@ -111,5 +111,5 @@ _02/20/2016 - 0.2 alpha_
 
 
 _02/16/2016 - 0.1 alpha_
-    This is an alpha release, there will be several bugs and things will probably be weird.
-    First release
+-    This is an alpha release, there will be several bugs and things will probably be weird.
+-    First release
