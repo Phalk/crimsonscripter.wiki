@@ -97,17 +97,17 @@ _02/20/2016 - 0.3 alpha_
 
 
 _02/20/2016 - 0.2 alpha_
-    New script instruction: #page
-    New script instruction: #center
-    New script instruction: #right
-    New script instruction: #append
-    Changed BGM sound from WAV to OGG.
-    Temporarily disabled #SND instruction.
-    Default font changed to kaiu.ttf
-    Organized all the code and separated into different files.
-    Default script is now a placeholder file. The previous available demo will be available for download in a separate file.
-    Changed sound service to CSND.
-    More things that I forgot.
+    - New script instruction: #page
+    - New script instruction: #center
+    - New script instruction: #right
+    - New script instruction: #append
+- Changed BGM sound from WAV to OGG.
+-     Temporarily disabled #SND instruction.
+ -    Default font changed to kaiu.ttf
+  -   Organized all the code and separated into different files.
+   -  Default script is now a placeholder file. The previous available demo will be available for download in a separate file.
+   -  Changed sound service to CSND.
+   -  More things that I forgot.
 
 
 _02/16/2016 - 0.1 alpha_
