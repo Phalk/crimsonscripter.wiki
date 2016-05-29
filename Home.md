@@ -97,10 +97,10 @@ _02/20/2016 - 0.3 alpha_
 
 
 _02/20/2016 - 0.2 alpha_
-    - New script instruction: #page
-    - New script instruction: #center
-    - New script instruction: #right
-    - New script instruction: #append
+- New script instruction: #page
+- New script instruction: #center
+- New script instruction: #right
+- New script instruction: #append
 - Changed BGM sound from WAV to OGG.
 -     Temporarily disabled #SND instruction.
 -    Default font changed to kaiu.ttf
